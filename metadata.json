@@ -1,0 +1,7 @@
+{
+  "name": "Copy of DermaCheck AI",
+  "description": "An intelligent assistant that helps users detect, monitor, and care for their skin's health using visual AI technology. It analyzes skin photos, identifies potential conditions, provides personalized care recommendations, and tracks changes over time.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
